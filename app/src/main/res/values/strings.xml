@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Kanister Tracker</string>
+    <string name="settings">Einstellungen</string>
+    <string name="empty">Noch keine Kanister.\n\nHalte einen NFC-Tag ans Handy, um den ersten anzulegen.</string>
+    <string name="nfc_missing">Dieses Gerät hat kein NFC.</string>
+    <string name="nfc_off">NFC ist ausgeschaltet. Tippen, um es zu aktivieren.</string>
+
+    <string name="row">Getankt: %1$s · %2$s\nFällig: %3$s (%4$s)</string>
+    <string name="info">Sorte: %1$s\nZuletzt getankt: %2$s (%3$s)\nFällig: %4$s (%5$s)</string>
+    <string name="today">heute</string>
+    <plurals name="ago">
+        <item quantity="one">vor %d Tag</item>
+        <item quantity="other">vor %d Tagen</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="one">in %d Tag</item>
+        <item quantity="other">in %d Tagen</item>
+    </plurals>
+    <plurals name="overdue">
+        <item quantity="one">seit %d Tag überfällig</item>
+        <item quantity="other">seit %d Tagen überfällig</item>
+    </plurals>
+
+    <string name="refill">Neu befüllt</string>
+    <string name="close">Schließen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="save">Speichern</string>
+    <string name="write">Auf Tag schreiben</string>
+    <string name="delete">Löschen</string>
+    <string name="new_canister">Neuer Kanister</string>
+    <string name="fuel">Kraftstoff</string>
+    <string name="filled_on">Getankt am %s</string>
+    <string name="label">Bezeichnung (optional)</string>
+    <string name="edit_hint">Zum Ändern von Sorte oder Datum den Tag ans Handy halten.</string>
+    <string name="hold_tag">Tag jetzt ans Handy halten …</string>
+    <string name="written">Tag beschrieben</string>
+    <string name="wrong_tag">Das ist ein anderer Tag. Bitte den richtigen Kanister verwenden.</string>
+    <string name="write_failed">Schreiben fehlgeschlagen. Tag ruhig halten und erneut versuchen.</string>
+    <string name="read_only">Dieser Tag ist schreibgeschützt oder nicht geeignet.</string>
+    <string name="read_failed">Tag konnte nicht gelesen werden. Bitte erneut versuchen.</string>
+    <string name="foreign_title">Tag enthält andere Daten</string>
+    <string name="foreign_text">Beim Beschreiben werden die vorhandenen Daten überschrieben.</string>
+    <string name="overwrite">Überschreiben</string>
+
+    <string name="shelf_life">Haltbarkeit in Monaten</string>
+    <string name="days_before">Erinnern (Tage vor Fälligkeit)</string>
+    <string name="days_before_help">Mit Komma trennen, 0 = am Fälligkeitstag, leer = aus</string>
+    <string name="reminder_time">Uhrzeit: %s</string>
+    <string name="invalid_settings">Ungültige Eingabe. Monate: 1–120, Tage: 0–3650.</string>
+    <string name="no_permission">Ohne Berechtigung gibt es keine Erinnerungen.</string>
+
+    <string name="channel">Fälligkeit</string>
+    <string name="due_title">%1$s: %2$s</string>
+    <string name="due_text">%1$s, getankt am %2$s, fällig am %3$s</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.App" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#53DBC9</item>
+        <item name="colorOnPrimary">#003731</item>
+        <item name="colorPrimaryContainer">#005048</item>
+        <item name="colorOnPrimaryContainer">#74F8E5</item>
+        <item name="colorSecondaryContainer">#334B47</item>
+        <item name="colorOnSecondaryContainer">#CCE8E3</item>
+        <item name="colorTertiaryContainer">#653E00</item>
+        <item name="colorOnTertiaryContainer">#FFDDB4</item>
+    </style>
+</resources>

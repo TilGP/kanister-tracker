@@ -1,0 +1,13 @@
+<resources>
+    <!-- Fallback palette (teal / amber). Android 12+ replaces it with wallpaper colors (DynamicColors in App). -->
+    <style name="Theme.App" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#006A60</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#74F8E5</item>
+        <item name="colorOnPrimaryContainer">#00201C</item>
+        <item name="colorSecondaryContainer">#CCE8E3</item>
+        <item name="colorOnSecondaryContainer">#051F1C</item>
+        <item name="colorTertiaryContainer">#FFDDB4</item>
+        <item name="colorOnTertiaryContainer">#291800</item>
+    </style>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <color name="good">#66BB6A</color>
+    <color name="warn">#FDD835</color>
+    <color name="bad">#EF5350</color>
+</resources>
